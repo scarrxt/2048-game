@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>2048 | Neon Loft</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <header class="hero">
+        <div>
+          <p class="kicker">Swipe, slide, and stack</p>
+          <h1>2048</h1>
+          <p class="subtitle">
+            Merge tiles. Chase the glow. Try to reach 2048.
+          </p>
+        </div>
+        <div class="scores">
+          <div class="score-card">
+            <span class="label">Score</span>
+            <span id="score" class="value">0</span>
+          </div>
+          <div class="score-card">
+            <span class="label">Best</span>
+            <span id="best" class="value">0</span>
+          </div>
+          <button id="newGame" class="btn">New Game</button>
+        </div>
+      </header>
+
+      <section class="content">
+        <section class="board-wrap">
+          <div class="board" id="board">
+            <div class="grid" id="grid"></div>
+            <div class="tiles" id="tiles"></div>
+            <div class="overlay" id="overlay" hidden>
+              <div class="overlay-card">
+                <h2 id="overlayTitle">Game Over</h2>
+                <p id="overlayText">Try again and beat your high score.</p>
+                <button id="tryAgain" class="btn">Play Again</button>
+              </div>
+            </div>
+          </div>
+          <div class="hint">
+            Use arrow keys or swipe to move tiles.
+          </div>
+        </section>
+
+        <aside class="leaderboard">
+          <div class="leaderboard-header">
+            <h2>High Scores</h2>
+            <p>Top five runs on this device.</p>
+          </div>
+          <ol id="highScores" class="high-scores"></ol>
+        </aside>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
